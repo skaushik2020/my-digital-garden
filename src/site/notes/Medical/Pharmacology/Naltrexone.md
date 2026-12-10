@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/medical/pharmacology/naltrexone/","dg-note-properties":{"type":"Naltrexone","class":"mu-opioid receptor antagonist","system":"CNS & Psychiatry","conditions":["Alcohol Use Disorder - Relapse Prevention"],"share_link":"https://share.note.sx/p1456h6r#zL2MdnZSUYY8Qk3KzpnlZTvplNDkdX/KwNPGnHR+A1M","share_updated":"2026-12-10T00:15:32+05:30"}}
+{"dg-publish":true,"permalink":"/medical/pharmacology/naltrexone/","dg-note-properties":{"type":"Naltrexone","class":"mu-opioid receptor antagonist","system":"CNS & Psychiatry","conditions":["Alcohol Use Disorder - Relapse Prevention"],"share_link":"https://share.note.sx/p1456h6r#zL2MdnZSUYY8Qk3KzpnlZTvplNDkdX/KwNPGnHR+A1M","share_updated":"2026-12-10T00:15:32+05:30","aliases":null}}
 ---
 
 # 💊 Naltrexone
